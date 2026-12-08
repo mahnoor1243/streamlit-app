@@ -8,7 +8,7 @@ import streamlit as st
 import joblib
 
 # Load saved model
-model = joblib.load("models/best_model.pkl")
+model = joblib.load("best_model.pkl")
 
 # App title
 st.title("Customer Complaint Classification")
