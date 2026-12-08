@@ -75,10 +75,9 @@ st.markdown("""
 def load_model():
     model_path = os.path.join(
         os.path.dirname(os.path.abspath(__file__)),
-        "models",
         "best_model.pkl"
     )
-
+    return joblib.load(model_path)
     return joblib.load(model_path)
 
 
